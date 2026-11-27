@@ -24,7 +24,7 @@ The theorem names in *QuasarCovariance.lean* are
 
 ## Scope of the formalization
 
-The file expands the second-moment formula algebraically. It takes the centered analytic model and its zero pseudo-covariance as physical inputs. It does not formalize the derivation of properness from stationarity, the general expectation or measure-theoretic construction, or the angular GW response. Equality of the full real Gaussian law follows by the external facts that real linear maps of a joint Gaussian vector remain Gaussian and that the mean and covariance determine a finite-dimensional Gaussian law, including singular cases. These two facts and their application are outside the Lean file.
+The file expands the second-moment formula algebraically. It takes the centered analytic model and its zero pseudo-covariance as physical inputs. It does not formalize the derivation of properness from stationarity, the general expectation or measure-theoretic construction, or the angular GW response. The Gaussian module proves equality of probability laws for centered Gaussian measures with equal coordinate covariances. It handles singular covariance directly. The joint theorem applies this directly to the common-phase covariance, including the signed plus/cross convention, given the actual Gaussian readout moments. The physical readout theorem starts from two centered Gaussian source laws with the specified proper complex spectral blocks. It builds the actual real-linear measurement on those sources and proves that the two pushforward measures coincide at a common observing phase. The proof also checks the Stokes sign convention. Survey schedules and the physical derivation of the source hypotheses are separate. [Source model, theorem and replay](GAUSSIAN-READOUT.md) · [Verified axioms](LIFT-CHECKED.txt) [Combined theorem](QuasarReadoutLaw.lean) [Gaussian theorems and replay](GAUSSIAN-LAW.md) · [Verified axioms](GAUSSIAN-CHECKED.txt)
 
 The common-phase hypothesis is essential. Distinct complex time phases or complex finite-distance propagation kernels are outside the null unless their phases can be absorbed into a common scalar and a real response. The quarter-phase lemma checks the sign of a simple algebraic example. The file does not compute actual catalogue transfers, finite-distance kernels, sky limits, estimator posteriors or a timed full-sky likelihood.
 
@@ -34,7 +34,8 @@ The source pins Lean **4.24.0** and mathlib commit **f897ebcf72cd16f89ab4577d0c8
 
     lake update
     lake exe cache get Mathlib.Data.Complex.BigOperators Mathlib.Algebra.BigOperators.Fin Mathlib.Tactic.NormNum Mathlib.Tactic.Ring
-    lake env lean --trust=0 QuasarCovariance.lean
+    lake --wfail build
+    lake env lean --trust=0 QuasarReadoutLaw.lean
 
 For an existing checkout of the same mathlib revision with these imports compiled, pass the absolute path of *QuasarCovariance.lean* to the same **lake env lean** command from that checkout. [Lean 4.24.0](https://github.com/leanprover/lean4/releases/tag/v4.24.0), [Pinned mathlib revision](https://github.com/leanprover-community/mathlib4/tree/f897ebcf72cd16f89ab4577d0c826cd14afaafc7)
 

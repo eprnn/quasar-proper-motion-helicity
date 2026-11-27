@@ -17,7 +17,7 @@ The [supplement](supplement/README.md) specifies signs, seeds, quadrature, expec
 
 ## Formal proof coverage
 
-Lean checks the common-phase covariance identity for finite real responses, the disappearance of signed helicity, and a quarter-cycle example that recovers its sign. The Gaussian-law inference and the physical survey transfer are described separately in the paper. [Theorems, assumptions and build instructions](lean/README.md)
+Lean checks the common-phase covariance identity for finite real responses, the disappearance of signed helicity, and a quarter-cycle example that recovers its sign. Starting from a centered Gaussian source with the stated real and imaginary covariances, Lean also proves equality of the full output probability laws for different signed helicities, including singular covariance. The observing schedule determines whether a real catalogue meets the common-phase assumption. [Theorems, assumptions and build instructions](lean/README.md)
 
 ## Authorship
 
