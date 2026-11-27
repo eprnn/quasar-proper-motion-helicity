@@ -17,7 +17,7 @@ The [supplement](supplement/README.md) specifies signs, seeds, quadrature, expec
 
 ## Formal proof coverage
 
-This version contains the covariance derivation and numerical checks. A formal Lean proof of the common-filter covariance identity is in preparation.
+Lean checks the common-phase covariance identity for finite real responses, the disappearance of signed helicity, and a quarter-cycle example that recovers its sign. The Gaussian-law inference and the physical survey transfer are described separately in the paper. [Theorems, assumptions and build instructions](lean/README.md)
 
 ## Authorship
 
