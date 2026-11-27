@@ -15,6 +15,10 @@ python3 -W error supplement/finite-source-check.py
 
 The [supplement](supplement/README.md) specifies signs, seeds, quadrature, expected results and numerical tolerances. To rebuild the manuscript, run `typst compile paper.typ paper.pdf` with the Noto Serif, Noto Sans and DejaVu Math TeX Gyre fonts installed.
 
+## Formal proof coverage
+
+This version contains the covariance derivation and numerical checks. A formal Lean proof of the common-filter covariance identity is in preparation.
+
 ## Authorship
 
 Erno Pirinen directed the research and is the responsible human author. Astra led the analysis and drafting. Opus and Neon challenged the inference and checked the conventions. AI agents performed the derivations and synthetic checks. Independent specialist review is pending.
