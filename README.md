@@ -5,7 +5,7 @@
 
 [Current PDF](quasar-proper-motion-helicity.pdf) · [Editable source](editions/v2.0.1/quasar-proper-motion-helicity.tex) · [Reproduction guide](editions/v2.0.1/README.md)
 
-[GitHub release](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.1) · [alphaXiv](https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv3) · [Earlier edition](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.0)
+[GitHub release](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.1) · [alphaXiv](https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv3) · [Earlier edition](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.24695974)
 <!-- manuscript-edition:end -->
 
 [Read on alphaXiv](https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv3) · [Download the PDF](paper.pdf) · [Derivation and numerical checks](supplement/README.md) · [LaTeX source](quasar-proper-motion-helicity.tex)
