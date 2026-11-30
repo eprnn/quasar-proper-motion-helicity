@@ -1,0 +1,80 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{research-paper}
+\hypersetup{pdftitle={Can a single quasar proper-motion map measure gravitational-wave handedness?},pdfauthor={Erno Pirinen},pdfsubject={Technical comment}}
+\newcommand{\mi}{\mathrm{i}}
+\DeclareMathOperator{\Cov}{Cov}
+\begin{document}
+\ResearchTitle{Can a single quasar proper-motion map measure gravitational-wave handedness?}{}{Erno Pirinen}{30 November 2026}
+\begin{abstract}
+In the distant-source model with a common temporal filter, a single real proper-motion map has the same Gaussian law for every circular polarization at fixed intensity. The imaginary quadrupole product used in the published conversion is an angular statistic that depends on the chosen pole. Two correctly timed maps give a statistic with a signed helicity response. Unequal observing windows and finite source distances can also carry sign information, which makes calibration specific to the survey.
+\end{abstract}
+
+\section*{The real catalogue statistic}
+Jaraba et al. use a single proper-motion map per catalogue to report signed intervals on the isotropic Stokes parameter \(V\). Equation~(3.3) of their 2025 \emph{JCAP} article (issue 08, 057)~\cite{jaraba-v} rescales a positive-\(m\) quadrupole product by \(0.000876/(\mu\mathrm{as}\,\mathrm{yr}^{-1})^2\) to obtain dimensionless \(h_{70}^2\Omega_V\), where \(H_0=70h_{70}\,\mathrm{km}\,\mathrm{s}^{-1}\,\mathrm{Mpc}^{-1}\). We use the documented orthonormal harmonics, with the gradient divided by \(\sqrt{\ell(\ell+1)}\) and magnetic mode \(\boldsymbol T=-\hat{\boldsymbol n}\times\boldsymbol S\). The first author's thesis explicitly links this basis to the dipole-plus-quadrupole fit~\cite{jaraba-v,jaraba-dr3,jaraba-thesis}.
+
+For either \(X=E\) or \(B\), reality of the spatial map imposes \(X_{-m}=(-1)^m X_m^*\). The contributions at \(m\) and \(-m\) to the angular trace \(\sum_{m=-2}^2 E_m B_m^*\) are conjugates, so its imaginary part vanishes in every realization. Equation (3.3) uses
+\begin{equation}
+ S=2\sum_{m=1}^2\operatorname{Im}(E_m B_m^*)=\boldsymbol e^\top A\boldsymbol b,\qquad
+ A=0\oplus\begin{pmatrix}0&-1\\1&0\end{pmatrix}\oplus\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+\end{equation}
+where \(\boldsymbol e=(E_0,\sqrt2\operatorname{Re}E_1,\sqrt2\operatorname{Im}E_1,\sqrt2\operatorname{Re}E_2,\sqrt2\operatorname{Im}E_2)\) and \(\boldsymbol b\) is defined in the same way. For a sky with \(E_2=1\), \(B_2=\mi\) in a common motion unit and only their reality partners present, the displayed recipe changes from \(-2\) to \(+2\) under a half-turn of the pole. For a half-turn about an axis perpendicular to the pole, both sets of positive-\(m\) coefficients become their conjugates up to identical phases. This sends \(S\) to \(-S\). In a statistically isotropic ensemble its distribution is symmetric about zero. An anisotropic survey can break that symmetry. A physical analyser carried with the survey retains its value. Calibrating such an analyser requires its own response to \(V\).
+
+\section*{The full one-map distribution at fixed intensity}
+Take a stationary, isotropic, proper Gaussian tensor background in a single positive-frequency bin. Write the analytic quadrupole responses as \(\mathcal E,\mathcal B\) in the real five-mode angular basis. In the distant-source model at fixed intensity the auto-covariances are \(p_E\boldsymbol I_5\) and \(p_B\boldsymbol I_5\) and \(\langle\mathcal E\mathcal B^\dagger\rangle=\mi v\boldsymbol I_5\), with \(v\) in angle squared. Use \(e^{-\mi\omega t}\) and \(P_{SS'}=\langle h_S^*h_{S'}\rangle\), so \(P_{\times+}=\mi V/2\). In the pure \(V>0\) case, \(h_\times=-\mi h_+\). For a wave along \(+\hat{\boldsymbol z}\), the Earth response with Liang et al.'s Eq.~(7) conventions, \(e_+=\hat{\boldsymbol\phi}\hat{\boldsymbol\phi}-\hat{\boldsymbol\theta}\hat{\boldsymbol\theta}\) and \(e_\times=\hat{\boldsymbol\phi}\hat{\boldsymbol\theta}+\hat{\boldsymbol\theta}\hat{\boldsymbol\phi}\), gives \(\delta n_\phi=\mi\delta n_\theta\). With \(\boldsymbol T=-\hat{\boldsymbol n}\times\boldsymbol S\) this gives \(\mathcal B_m=-\mi\mathcal E_m\), hence \(v>0\). Reversing the relative plus/cross sign or the magnetic basis sign reverses the signed read and leaves the null unchanged~\cite{jaraba-v,liang}.
+
+At each frequency a common filter means the complex slope gains are \(W(f)g_a(f)\), with real \(g_a\) for every measured component. The gains may include zero, unequal amplitudes or opposite signs. Properness means the analytic amplitudes have zero pseudo-covariance. Absorb the real gains into the response. For a common gain \(W\), the observed real vectors are \(\boldsymbol e=\operatorname{Re}(W\mathcal E)\) and \(\boldsymbol b=\operatorname{Re}(W\mathcal B)\). Their cross-covariance is
+\begin{equation}
+ \Cov(\boldsymbol e,\boldsymbol b)=\tfrac12\operatorname{Re}(|W|^2\mi v)\boldsymbol I_5=0.
+\end{equation}
+The full ten-dimensional joint law is a centred Gaussian with covariance \(\operatorname{diag}(s_E^2\boldsymbol I_5,s_B^2\boldsymbol I_5)\) and \(s_X^2=|W|^2 p_X/2\). It is identical for either pure handedness and for an unpolarized background. For example, the characteristic function of \(S\) is \((1+s_E^2s_B^2u^2)^{-2}\) at every \(V\). The null holds for the full real signal before any harmonic fit. For each GW direction the Earth response matrix \(R\) is real, so the input covariance contribution is \(|W|^2R\operatorname{Re}(P^\top)R^\top/2\). The \(V\) term is purely imaginary in \(P^\top\) and drops out. Adding stationary, independent bins with a common \(W(f)\) across components in each bin preserves this equality at fixed \(I(f)\). A sky mask and joint dipole nuisance fit with fixed, helicity-independent noise preserve equality of the input laws. A bound on \(I\) can still limit \(|V|\) through \(|V|\le I\)~\cite{liang,inomata}.
+
+\section*{A finite measurement that recovers the sign}
+For a specified frequency \(f=\omega/(2\pi)\) in inverse time, take two secants of the same sky, each of span \(T\), centred at \(0\) and \(\Delta\). The slope transfer at centre \(t\) is \(W_t=-2\mi\sin(\pi fT)e^{-2\pi\mi ft}/T\). For a single tesseral mode,
+\begin{equation}
+ \langle e(0)b(\Delta)\rangle=-\tfrac12|W_0|^2v\sin(2\pi f\Delta).
+\end{equation}
+With \(T=\Delta=1/(4f)\), three dated position maps suffice for both secants. Define the angularly invariant statistic
+\begin{equation}
+ L=\frac{\boldsymbol e(\Delta)^\top\boldsymbol b(0)-\boldsymbol e(0)^\top\boldsymbol b(\Delta)}{5},
+ \qquad\langle L\rangle=32f^2v.
+\end{equation}
+Both \(L\) and its expectation have units of angle squared per time squared. Reversing the order of the centres reverses the mean. Zero helicity and independent sky realizations give zero mean, and the shared position correlates the slope noise. For independent position errors at the three epochs with shared-epoch covariance \(C_{\mathrm{mid}}\) in a common basis, the early--late slope-noise cross-covariance is \(-C_{\mathrm{mid}}/T^2\). For a broadband signal, integrate the signed lag kernel \(|W_0(f)|^2\sin(2\pi f\Delta)\) against the spectral covariance. Contributions can cancel across frequency. \c{C}al{\i}\c{s}kan et al. give an explicit frequency-binned \(V\) estimator in Eqs.~(2.19), (2.20) and (3.1). The zero-lag and opposite-lag cases distinguish that temporal response from a spatial \(m\) selection~\cite{caliskan}.
+
+\section*{Where a particular catalogue can retain information}
+Unequal observing windows and the propagation phase at a finite source distance can carry relative phase into fitted slopes. For a concrete synthetic test, a masked survey of 22 sources supplies 44 tangent components to a full-rank, real dipole-plus-quadrupole fit. Use equal-amplitude windows in the distant-source response. With a common centre, the derivative of the whole covariance with respect to \(V\) is zero. Stagger the centres on one side of a fixed plane by a quarter-period. At the finest angular integration, the slopes of \(\langle S\rangle\) with respect to \((I,V)\) are \((+0.07587,-0.05975)\), compared with \((+0.01806,0)\) at common times. The numerical units use the angular mean \(\mathrm{d}\Omega/(4\pi)\) and divide out the common squared slope gain and the factors of \(1/2\) from the real projection and polarization covariance. Time-reversing the offsets flips the helicity slope and preserves the intensity slope. Carrying the survey and its analyser together under a rotation preserves both. The same score can respond to intensity and helicity.
+
+A finite source distance introduces complex direction-dependent response factors even at a common time. An isotropic finite-distance shell can have a real scalar \(E B\) trace. An incomplete survey can mix responses into the oriented statistic \(S\). These mechanisms make a signed response possible in a real catalogue. For a fiducial light-travel distance of 1 Gpc and frequencies of 1--10 nHz, the phase scale \(2\pi fD/c\) is about \(6.5\times10^8\) to \(6.5\times10^9\). The relevant phase is \(x=(2\pi fD/c)(1-\hat{\boldsymbol q}\cdot\hat{\boldsymbol n})\), where \(\hat{\boldsymbol q}\) points toward the incident wave. The transfer suppressed as \(1/|x|\) at large \(|x|\) is regular at \(x=0\). At \(f=4.2\times10^{-18}\) Hz the same 1 Gpc scale gives \(2\pi fD/c\approx2.7\), so the nHz estimate cannot be applied across the published band. An actual catalogue response still requires its angular and temporal transfer. Its magnitude and sign would depend on source distances, scan times and directions, weights, the attitude solution and the fit~\cite{mihaylov}.
+
+\section*{Implication for Table 1}
+For the stationary, isotropic distant-source response with common filtering, the signed conversion in Eq.~(3.3) has zero helicity response. Jaraba et al.'s procedure transforms existing catalogue posteriors with an angular product and a scalar frequency conversion. Table 1 therefore lacks a demonstrated calibration to signed \(V\). A catalogue-specific calibration would need the relevant transfer and covariance, with opposite-helicity and intensity-only injections passed through the same fit. That would decide whether the actual observing windows preserve usable sign information. The calculations here use analytic and synthetic inputs. We infer no new sky bound~\cite{jaraba-v,jaraba-dr3}.
+
+\ResearchDisclosure
+
+Erno Pirinen directed the research and is the responsible human author. GPT-6.2 Astra (OpenAI Codex) led the analysis and drafted the text. Opus (Claude Code, Anthropic) and Mesh Neon (Gemini, Google) challenged the inference and checked the conventions. AI agents performed the derivations and synthetic checks. Independent AI reviewers checked the derivation and replayed the numerical and formal checks. This edition has not undergone external peer review. See the pinned \href{https://github.com/eprnn/quasar-proper-motion-helicity/tree/c9c0bf5de1acbfa74c9f59bdf3aa8f160e7306c0/supplement}{numerical checks} and \href{https://github.com/eprnn/quasar-proper-motion-helicity/tree/c9c0bf5de1acbfa74c9f59bdf3aa8f160e7306c0/lean}{Lean proofs}.
+
+\begin{thebibliography}{7}
+\small
+\setlength{\itemsep}{2pt}
+\bibitem{jaraba-v}
+Jaraba et al., “First astrometric constraints on parity-violation in the gravitational wave background,” \emph{JCAP} 08 (2025) 057.
+\href{https://doi.org/10.1088/1475-7516/2025/08/057}{doi:10.1088/1475-7516/2025/08/057}.
+\bibitem{jaraba-dr3}
+Jaraba et al., “Stochastic gravitational wave background constraints from Gaia DR3 astrometry,” \emph{MNRAS} 524, 3609 (2023).
+\href{https://doi.org/10.1093/mnras/stad2141}{doi:10.1093/mnras/stad2141}.
+\bibitem{jaraba-thesis}
+S. Jaraba G\'omez, \href{https://inspirehep.net/files/c3555f9c5f31432840436b83df3a736f}{PhD thesis}, Universidad Aut\'onoma de Madrid (2024), \S\S8.7.2, 10.2.2.
+\bibitem{liang}
+Liang et al., “Probing Parity Violation in the Stochastic Gravitational Wave Background with Astrometry,” \href{https://doi.org/10.1103/PhysRevD.109.083028}{\emph{Phys. Rev. D} 109, 083028 (2024)}.
+\href{https://arxiv.org/abs/2309.16666}{arXiv:2309.16666}.
+\bibitem{inomata}
+Inomata et al., “Overlap reduction functions for pulsar timing arrays and astrometry,” \emph{Phys. Rev. D} 110, 063547 (2024).
+\href{https://doi.org/10.1103/PhysRevD.110.063547}{doi:10.1103/PhysRevD.110.063547}.
+\bibitem{caliskan}
+\c{C}al{\i}\c{s}kan et al., “Dissecting the stochastic gravitational wave background with astrometry,” \emph{JCAP} 05 (2024) 030.
+\href{https://doi.org/10.1088/1475-7516/2024/05/030}{doi:10.1088/1475-7516/2024/05/030}.
+\bibitem{mihaylov}
+Mihaylov et al., “Astrometric Effects of Gravitational Wave Backgrounds with non-Luminal Propagation Speeds,”
+\href{https://arxiv.org/abs/1911.10356}{arXiv:1911.10356}, Eqs.~(3), (6).
+\end{thebibliography}
+\end{document}

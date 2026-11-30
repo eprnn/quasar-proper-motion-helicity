@@ -1,8 +1,14 @@
 # Can a single quasar proper-motion map measure gravitational-wave handedness?
 
-**30 November 2026 edition (v2.0.0).** [Read the revised PDF](editions/v2.0.0/quasar-proper-motion-helicity.pdf) or [reproduce it from source](editions/v2.0.0/README.md). The earlier edition and its checks are described below.
+<!-- manuscript-edition:start -->
+**Edition v2.0.1.** The first-page AI disclosure notice now aligns with the abstract. The scientific content is unchanged.
 
-[Read on alphaXiv](https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicity) · [Download the PDF](paper.pdf) · [Derivation and numerical checks](supplement/README.md) · [Typesetting source](paper.typ)
+[Current PDF](quasar-proper-motion-helicity.pdf) · [Editable source](editions/v2.0.1/quasar-proper-motion-helicity.tex) · [Reproduction guide](editions/v2.0.1/README.md)
+
+[GitHub release](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.1) · [alphaXiv](https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv3) · [Earlier edition](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.0)
+<!-- manuscript-edition:end -->
+
+[Read on alphaXiv](https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv3) · [Download the PDF](paper.pdf) · [Derivation and numerical checks](supplement/README.md) · [LaTeX source](quasar-proper-motion-helicity.tex)
 
 A gravitational-wave background can favor one handedness. With a common observing schedule and the same real response at Earth, a single quasar proper-motion map has the same Gaussian probability law for either handedness at fixed intensity. Two maps of the same sky taken a quarter cycle apart can distinguish the signs. The paper gives the covariance proof and a synthetic survey in which unequal observation times restore a signed response. It reports no new observational limit.
 

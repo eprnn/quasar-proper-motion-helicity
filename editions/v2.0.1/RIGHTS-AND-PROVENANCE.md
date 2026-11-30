@@ -1,0 +1,5 @@
+# Rights and provenance
+
+Erno Pirinen is the responsible author. The editorial manuscript v1.1 is dated 30 November 2026. The supplement and Lean proof files are byte-identical to the public companion at commit c9c0bf5de1acbfa74c9f59bdf3aa8f160e7306c0. The original v1.0 PDF is preserved at alphaXiv and in that commit. [Original preprint](https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicity) · [Pinned companion](https://github.com/eprnn/quasar-proper-motion-helicity/tree/c9c0bf5de1acbfa74c9f59bdf3aa8f160e7306c0)
+
+Erno Pirinen authorized public distribution of this manuscript and its reproduction files. Rights are reserved. NumPy, LaTeX, Tectonic, Lean and mathlib are external dependencies obtained from their respective maintainers. Third-party citations and the font subsets embedded by the LaTeX build retain their applicable terms. The earlier Typst edition used Noto and DejaVu fonts, which retain their applicable terms. [alphaXiv platform license](https://www.alphaxiv.org/docs/submission-policy#license)

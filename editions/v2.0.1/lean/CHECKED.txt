@@ -1,0 +1,24 @@
+Compiler and package validation
+
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib source pin: f897ebcf72cd16f89ab4577d0c826cd14afaafc7 (v4.24.0)
+Lake parsed lakefile.toml and translated its pinned dependency successfully.
+Lean checked QuasarCovariance.lean with prebuilt mathlib imports, --trust=0,
+and -DwarningAsError=true. Exit status 0.
+
+Axiom report
+
+'QuasarCovariance.quadratureMoment_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuasarCovariance.relativePhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuasarCovariance.readCovariance_commonPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuasarCovariance.readCovariance_absorbRealGains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuasarCovariance.readCovariance_helicityIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuasarCovariance.readCovariance_helicityIndependentWithRealGains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuasarCovariance.stokesCovariance_offDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuasarCovariance.stokesCovariance_commonPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuasarCovariance.stokesCovariance_quarterPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The source inspection found no additional axiom declarations, admitted proofs,
+or native_decide. As a negative control, changing the quarter-phase result
+from -V/4 to +V/4 on standard input caused Lean to reject the proof with an
+unsolved goal. First-time dependency fetching was outside this local check.
