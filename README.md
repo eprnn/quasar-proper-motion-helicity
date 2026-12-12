@@ -1,9 +1,19 @@
 # Can a single quasar proper-motion map measure gravitational-wave handedness?
 
+## Revised preprint · 12 December 2026
+
+This preprint updates the layout, AI contributions and verification statement. It has not been peer reviewed.
+
+**Can a single quasar proper-motion map measure gravitational-wave handedness?** · v2.0.2
+
+[PDF](editions/v2.0.2/quasar-proper-motion-helicity.pdf) · [Source](editions/v2.0.2/paper-source.zip) · [Changes](editions/v2.0.2/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.2) · [Paper page](https://ernopirinen.com/research/quasar-proper-motion-helicity/)
+
+## Research and earlier materials
+
 <!-- manuscript-edition:start -->
 **Edition v2.0.1.** The first-page AI disclosure notice now aligns with the abstract. The scientific content is unchanged.
 
-[Current PDF](quasar-proper-motion-helicity.pdf) · [Editable source](editions/v2.0.1/quasar-proper-motion-helicity.tex) · [Reproduction guide](editions/v2.0.1/README.md)
+[Previous PDF](quasar-proper-motion-helicity.pdf) · [Editable source](editions/v2.0.1/quasar-proper-motion-helicity.tex) · [Reproduction guide](editions/v2.0.1/README.md)
 
 [GitHub release](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.1) · [alphaXiv](https://www.alphaxiv.org/abs/2611.quasar-proper-motion-helicityv3) · [Earlier edition](https://github.com/eprnn/quasar-proper-motion-helicity/releases/tag/v2.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.24695974)
 <!-- manuscript-edition:end -->

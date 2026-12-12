@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "To cite the manuscript, use the preferred citation."
+title: "Can a single quasar proper-motion map measure gravitational-wave handedness?"
+type: software
+authors:
+  - family-names: Pirinen
+    given-names: Erno
+    orcid: "https://orcid.org/0009-0006-7538-4661"
+version: "2.0.2"
+preferred-citation:
+  type: generic
+  title: "Can a single quasar proper-motion map measure gravitational-wave handedness?"
+  authors:
+    - family-names: Pirinen
+      given-names: Erno
+      orcid: "https://orcid.org/0009-0006-7538-4661"
+  version: "2.0.2"
